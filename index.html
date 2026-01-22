@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Portail de Connexion Segur</title>
+    <style>
+        body { font-family: sans-serif; display: flex; justify-content: center; padding-top: 50px; }
+        .login-container { border: 1px solid #ccc; padding: 20px; border-radius: 8px; width: 300px; }
+        .error { color: red; display: none; }
+        .success { color: green; display: none; }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <h2>Connexion Sécurisée</h2>
+        <form id="auth-form">
+            <label for="user_id_x99">Identifiant :</label><br>
+            <input type="text" id="user_id_x99" name="username"><br><br>
+
+            <label for="pwd_secure_123">Mot de passe :</label><br>
+            <input type="password" id="pwd_secure_123" name="password"><br><br>
+
+            <button type="submit" id="btn-login-action">Se connecter</button>
+        </form>
+        <p id="msg-error" class="error">Identifiants invalides !</p>
+        <p id="msg-success" class="success">Connexion réussie ! Bienvenue.</p>
+    </div>
+
+    <script>
+        const form = document.getElementById('auth-form');
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const user = document.getElementById('user_id_x99').value;
+            const pass = document.getElementById('pwd_secure_123').value;
+            
+            if (user === 'admin' && pass === 'supersecret') {
+                document.getElementById('msg-success').style.display = 'block';
+                document.getElementById('msg-error').style.display = 'none';
+            } else {
+                document.getElementById('msg-error').style.display = 'block';
+                document.getElementById('msg-success').style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
