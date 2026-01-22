@@ -30,7 +30,7 @@ Contrairement à une génération de code naïve (qui invente souvent des sélec
 
 ```bash
 # 1. Cloner le repo
-git clone [https://github.com/VOTRE-PSEUDO/agentic-qa-project.git](https://github.com/VOTRE-PSEUDO/agentic-qa-project.git)
+git clone [https://github.com/tchatchoualionel30/agentic-qa-project.git](https://github.com/tchatchoualionel30/agentic-qa-project.git)
 cd agentic-qa-project
 
 # 2. Installer le Runner (Node.js)
